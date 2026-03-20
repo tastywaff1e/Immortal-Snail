@@ -1,0 +1,5 @@
+name: ImmortalEndermite
+version: '1.0-SNAPSHOT'
+main: me.tastywaffle.immortalendermite.EndermitePlugin
+api-version: '1.21'
+author: abbie
